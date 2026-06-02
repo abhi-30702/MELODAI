@@ -8,10 +8,9 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org)
 [![HuggingFace](https://img.shields.io/badge/🤗_HuggingFace-Spaces-FFD21E?style=flat-square)](https://huggingface.co/spaces)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)]()
 
-> **Final Year Undergraduate Research Project**
+> **Postgraduate Research Project**
 > Domain: AI/ML · NLP · Generative Audio · Affective Computing
 
 [Demo](#-demo) · [Quickstart](#-quickstart) · [Architecture](#-architecture) · [Training](#-training) · [Results](#-results) · [Roadmap](#-roadmap)
@@ -110,7 +109,7 @@ melodai/
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/yourusername/melodai.git
+git clone https://github.com/abhi-30702/melodai.git
 cd melodai
 pip install -r requirements.txt
 ```
@@ -377,10 +376,10 @@ If you use MelodAI in your research, please cite:
 ```bibtex
 @misc{melodai2026,
   title     = {MelodAI: Emotion-Aware Music Generation via Conditioned Transformer Decoding},
-  author    = {Your Name},
+  author    = {Abhishek K},
   year      = {2026},
-  note      = {Final Year Undergraduate Research Project},
-  url       = {https://github.com/yourusername/melodai}
+  note      = {Postgraduate Research Project},
+  url       = {https://github.com/abhi-30702/MELODAI}
 }
 ```
 
@@ -397,7 +396,9 @@ If you use MelodAI in your research, please cite:
 
 ## 📄 License
 
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
+© 2026 Abhishek. All rights reserved.
+
+This project is submitted as a postgraduate research project. Redistribution, reuse, or reproduction of any part of this codebase without explicit written permission from the author is not permitted.
 
 Training datasets retain their original licenses (CC BY 4.0 / MIT).
 
@@ -407,6 +408,6 @@ Training datasets retain their original licenses (CC BY 4.0 / MIT).
 
 Made with 🎹 and a lot of ☕
 
-**MelodAI · Final Year Project · 2026**
+**MelodAI · Abhishek K · Postgraduate Research Project · 2026**
 
 </div>
